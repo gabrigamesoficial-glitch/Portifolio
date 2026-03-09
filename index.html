@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMR Studio | Bersaneti, Meneses & Ruiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-symbol">//</span> BMR Studio
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#projects">Projetos</a>
+        <a href="#about">A Equipe</a>
+        <a href="#contact">Contato</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Trabalhar Juntos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="container hero-content">
+
+      <p class="hero-eyebrow" id="hero-eyebrow">Freelancers · UI/UX · Dev · Estratégia</p>
+
+      <!-- Título com animação letra a letra via JS -->
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-line" id="hero-line-1">
+          Três mentes, <em>uma missão.</em>
+        </span>
+        <br />
+        <span class="hero-line" id="hero-line-2">
+          Design e código que <em>convertem.</em>
+        </span>
+      </h1>
+
+      <!-- Nomes aparecem em sequência após o título -->
+      <div class="hero-names" id="hero-names">
+        <span class="hero-name" data-delay="0">Bersaneti</span>
+        <span class="hero-name-dot">·</span>
+        <span class="hero-name" data-delay="150">Meneses</span>
+        <span class="hero-name-dot">·</span>
+        <span class="hero-name" data-delay="300">Ruiz</span>
+      </div>
+
+      <p class="hero-subtitle" id="hero-subtitle">
+        Transformamos ideias em produtos digitais que geram resultados reais —
+        do wireframe à entrega final, com atenção obsessiva a cada detalhe.
+      </p>
+
+      <div class="hero-actions" id="hero-actions">
+        <a href="#projects" class="btn btn-primary">Ver nossos projetos</a>
+        <a href="#about" class="btn btn-outline">Conhecer a equipe</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ PROJETOS ============ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <p class="section-eyebrow">Trabalhos Selecionados</p>
+        <h2 class="section-title">Projetos Recentes</h2>
+        <p class="section-desc">Uma seleção dos trabalhos que mais nos orgulhamos — cada um com um desafio único e uma
+          solução sob medida.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Card 1 -->
+        <article class="project-card" tabindex="0" data-reveal data-reveal-delay="0">
+          <div class="card-image">
+            <div class="card-preview">
+              <img src="assets/redbull.png" alt="Dashboard SaaS" />
+            </div>
+            <div class="card-overlay">
+              <a href="#" class="card-link-btn">Ver Projeto →</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">WebSite</span>
+            <h3 class="card-title">Red Bull</h3>
+            <p class="card-desc">Projeto conceitual que simula uma parceria com a Red Bull — desenvolvimento de uma
+              landing page com foco em alta performance e identidade visual da marca. (Projeto não oficial)</p>
+            <div class="card-members">
+              <span class="member-tag">Bersaneti</span>
+            </div>
+            <div class="card-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Figma</span>
+              <span class="tag">Responsive Design</span>
+              <span class="tag">UI/UX</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card featured" tabindex="0" data-reveal data-reveal-delay="120">
+          <div class="card-badge">Destaque</div>
+          <div class="card-image">
+            <div class="card-image-placeholder">
+              <span class="placeholder-icon">◈</span>
+              <span class="placeholder-label">E-commerce Premium</span>
+            </div>
+            <div class="card-overlay">
+              <a href="#" class="card-link-btn">Ver Projeto →</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">E-commerce</span>
+            <h3 class="card-title">Loja de Moda Luxo</h3>
+            <p class="card-desc">Redesign completo de uma loja de alto padrão, aumentando a taxa de conversão em 37% em
+              60 dias.</p>
+            <div class="card-members">
+              <span class="member-tag">Bersaneti</span>
+              <span class="member-tag">Meneses</span>
+              <span class="member-tag">Ruiz</span>
+            </div>
+            <div class="card-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Tailwind</span>
+              <span class="tag">UX Research</span>
+              <span class="tag">Shopify</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card" tabindex="0" data-reveal data-reveal-delay="240">
+          <div class="card-image">
+            <div class="card-image-placeholder">
+              <span class="placeholder-icon">◈</span>
+              <span class="placeholder-label">App Mobile</span>
+            </div>
+            <div class="card-overlay">
+              <a href="#" class="card-link-btn">Ver Projeto →</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">Mobile</span>
+            <h3 class="card-title">App Financeiro</h3>
+            <p class="card-desc">Design de produto para um app de controle financeiro pessoal, do protótipo à
+              especificação para devs.</p>
+            <div class="card-members">
+              <span class="member-tag">Meneses</span>
+              <span class="member-tag">Ruiz</span>
+            </div>
+            <div class="card-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">Prototyping</span>
+              <span class="tag">Design System</span>
+              <span class="tag">React Native</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="projects-footer" data-reveal>
+        <a href="#" class="btn btn-outline">Ver todos os projetos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ A EQUIPE ============ -->
+  <section class="section about" id="about">
+    <div class="container">
+
+      <div class="section-header about-header" data-reveal>
+        <p class="section-eyebrow">Quem somos</p>
+        <h2 class="section-title">Três mentes. Uma missão.</h2>
+        <p class="section-desc">
+          Unimos design estratégico, código de alta performance e gestão focada em resultado.
+          Não entregamos só interfaces bonitas — entregamos produtos que convertem, retêm e escalam.
+        </p>
+      </div>
+
+      <!-- Grid dos 3 membros -->
+      <div class="team-grid">
+
+        <!-- Membro 1 -->
+        <div class="team-card" data-reveal data-reveal-delay="0">
+          <div class="team-photo-wrap">
+            <div class="team-photo-placeholder">
+              <span class="team-initials">B</span>
+            </div>
+            <div class="team-photo-glow"></div>
+          </div>
+          <h3 class="team-name">Bersaneti</h3>
+          <p class="team-role">UI/UX Designer</p>
+          <p class="team-bio">Especialista em transformar complexidade em interfaces intuitivas. Obcecado por
+            tipografia, hierarquia visual e experiências que encantam.</p>
+          <div class="team-skills">
+            <div class="skill-item">
+              <span class="skill-name">UI/UX Design</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="--fill: 95%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Game Design / Design Gráfico</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="--fill: 92%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="team-socials">
+            <a href="#" class="social-icon-btn" aria-label="LinkedIn de Bersaneti" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5V8h3v11zM6.5 6.73A1.77 1.77 0 1 1 6.5 3.2a1.77 1.77 0 0 1 0 3.53zM20 19h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97V19h-3V8h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59V19z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Behance de Bersaneti" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029H23.7zM15.973 14h4.995c-.007-.968-.087-2.478-2.456-2.478-2.157 0-2.463 1.519-2.539 2.478zM8 11.979c1.688 0 2.508-.617 2.508-1.787 0-1.173-.88-1.784-2.508-1.784H5.31v3.571H8zm.067 5.386c1.853 0 2.875-.672 2.875-2.017s-1.022-2.017-2.875-2.017H5.31v4.034h2.757zM2 19V5h6.6c3.207 0 4.847 1.728 4.847 3.842 0 1.38-.73 2.559-1.96 3.106 1.558.44 2.476 1.77 2.476 3.412 0 2.594-2.077 4.64-5.21 4.64H2z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Membro 2 -->
+        <div class="team-card team-card--featured" data-reveal data-reveal-delay="150">
+          <div class="team-photo-wrap">
+            <div class="team-photo-placeholder">
+              <span class="team-initials">M</span>
+            </div>
+            <div class="team-photo-glow"></div>
+          </div>
+          <h3 class="team-name">Meneses</h3>
+          <p class="team-role">Desenvolvedor Full-Stack</p>
+          <p class="team-bio">Arquitet soluções robustas do back ao front. Apaixonado por performance, APIs bem
+            estruturadas e código que outros devs querem ler.</p>
+          <div class="team-skills">
+            <div class="skill-item">
+              <span class="skill-name">Front-end Dev</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="--fill: 93%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Back-end / APIs</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="--fill: 88%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="team-socials">
+            <a href="#" class="social-icon-btn" aria-label="LinkedIn de Meneses" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5V8h3v11zM6.5 6.73A1.77 1.77 0 1 1 6.5 3.2a1.77 1.77 0 0 1 0 3.53zM20 19h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97V19h-3V8h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59V19z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="GitHub de Meneses" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Membro 3 -->
+        <div class="team-card" data-reveal data-reveal-delay="300">
+          <div class="team-photo-wrap">
+            <div class="team-photo-placeholder">
+              <span class="team-initials">R</span>
+            </div>
+            <div class="team-photo-glow"></div>
+          </div>
+          <h3 class="team-name">Ruiz</h3>
+          <p class="team-role">Gerente de Projetos & Estratégia</p>
+          <p class="team-bio">Garante que cada entrega chegue no prazo, no escopo e acima das expectativas. Fala tanto
+            com o cliente quanto com o código.</p>
+          <div class="team-skills">
+            <div class="skill-item">
+              <span class="skill-name">Gestão de Projetos</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="--fill: 96%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Product Strategy</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="--fill: 85%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="team-socials">
+            <a href="#" class="social-icon-btn" aria-label="LinkedIn de Ruiz" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5V8h3v11zM6.5 6.73A1.77 1.77 0 1 1 6.5 3.2a1.77 1.77 0 0 1 0 3.53zM20 19h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97V19h-3V8h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59V19z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Behance de Ruiz" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029H23.7zM15.973 14h4.995c-.007-.968-.087-2.478-2.456-2.478-2.157 0-2.463 1.519-2.539 2.478zM8 11.979c1.688 0 2.508-.617 2.508-1.787 0-1.173-.88-1.784-2.508-1.784H5.31v3.571H8zm.067 5.386c1.853 0 2.875-.672 2.875-2.017s-1.022-2.017-2.875-2.017H5.31v4.034h2.757zM2 19V5h6.6c3.207 0 4.847 1.728 4.847 3.842 0 1.38-.73 2.559-1.96 3.106 1.558.44 2.476 1.77 2.476 3.412 0 2.594-2.077 4.64-5.21 4.64H2z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div><!-- /team-grid -->
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section class="section contact" id="contact">
+    <div class="contact-bg-glow"></div>
+    <div class="container contact-inner" data-reveal>
+      <p class="section-eyebrow">Disponível para novos projetos</p>
+      <h2 class="contact-title">Tem um projeto em mente?</h2>
+      <p class="contact-subtitle">
+        Respondemos em até 24 horas. Sem enrolação, sem proposta genérica —
+        vamos entender o seu problema e montar algo que funcione de verdade.
+      </p>
+      <div class="contact-actions">
+        <a href="https://wa.me/5511999999999?text=Olá!%20Vim%20pelo%20portfólio%20e%20gostaria%20de%20conversar."
+          class="btn btn-primary btn-large" target="_blank" rel="noopener">
+          💬 Falar no WhatsApp
+        </a>
+        <a href="mailto:contato@bmrstudio.com" class="btn btn-outline btn-large">
+          ✉ Enviar e-mail
+        </a>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path
+              d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5V8h3v11zM6.5 6.73A1.77 1.77 0 1 1 6.5 3.2a1.77 1.77 0 0 1 0 3.53zM20 19h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97V19h-3V8h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59V19z" />
+          </svg>
+          LinkedIn
+        </a>
+        <a href="#" class="social-link" aria-label="Behance" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path
+              d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029H23.7zM15.973 14h4.995c-.007-.968-.087-2.478-2.456-2.478-2.157 0-2.463 1.519-2.539 2.478zM8 11.979c1.688 0 2.508-.617 2.508-1.787 0-1.173-.88-1.784-2.508-1.784H5.31v3.571H8zm.067 5.386c1.853 0 2.875-.672 2.875-2.017s-1.022-2.017-2.875-2.017H5.31v4.034h2.757zM2 19V5h6.6c3.207 0 4.847 1.728 4.847 3.842 0 1.38-.73 2.559-1.96 3.106 1.558.44 2.476 1.77 2.476 3.412 0 2.594-2.077 4.64-5.21 4.64H2z" />
+          </svg>
+          Behance
+        </a>
+        <a href="#" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path
+              d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+          </svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-symbol">//</span> BMR Studio
+      </a>
+      <p class="footer-copy">© 2026 · Bersaneti, Meneses & Ruiz · Feito com atenção a cada pixel.</p>
+      <a href="#hero" class="back-to-top" aria-label="Voltar ao topo">↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
